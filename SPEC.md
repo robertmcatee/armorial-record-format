@@ -48,7 +48,7 @@ Design rules:
 | `id` | yes | Globally unique record identifier (URI or URN). |
 | `type` | yes | `"armorial-record"`. |
 | `armiger` | yes | Object: `name`, optional `location`, optional external identifiers. |
-| `status` | yes | `assumed`, `granted`, `matriculated`, `registered`, or `borne by prescription`. |
+| `status` | yes | `assumed`, `granted`, `matriculated`, `registered`, `attributed`, `by statute`, or `borne by prescription`. |
 | `dates` | no | `assumed`, `granted`, `recorded`, as ISO 8601 dates. |
 | `achievement` | yes | The arms themselves; see section 3. |
 | `blazon` | no | The conventional blazon text, as a rendered view of the achievement. Informative only. |
