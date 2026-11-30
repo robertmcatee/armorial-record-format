@@ -1,0 +1,16 @@
+The Armorial Record Format — Draft Specification
+
+Copyright (c) 2026 Robert Timothy McAtee.
+
+The specification text (SPEC.md and README.md) is licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+The canonical license text is at:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+You are free to share and adapt the specification text for any purpose,
+including commercially, provided you give appropriate credit, provide a
+link to the license, and indicate if changes were made.
+
+The JSON Schema and example records in this repository are factual and
+structural material; they may be implemented and reused freely, with
+attribution appreciated but not required.
