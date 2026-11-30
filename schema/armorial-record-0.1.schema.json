@@ -1,0 +1,349 @@
+{
+  "$defs": {
+    "achievement": {
+      "properties": {
+        "badge": {},
+        "compartment": {},
+        "crest": {
+          "properties": {
+            "elements": {
+              "items": {
+                "$ref": "#/$defs/charge"
+              },
+              "type": "array"
+            },
+            "torse": {
+              "items": {
+                "$ref": "#/$defs/tincture"
+              },
+              "maxItems": 2,
+              "minItems": 2,
+              "type": "array"
+            }
+          },
+          "type": "object"
+        },
+        "helm": {
+          "properties": {
+            "basis": {
+              "enum": [
+                "borne",
+                "by rank",
+                "house style"
+              ]
+            },
+            "form": {
+              "type": "string"
+            },
+            "material": {
+              "type": "string"
+            },
+            "orientation": {
+              "type": "string"
+            }
+          },
+          "type": "object"
+        },
+        "mantling": {
+          "properties": {
+            "lining": {
+              "$ref": "#/$defs/tincture"
+            },
+            "outside": {
+              "$ref": "#/$defs/tincture"
+            }
+          },
+          "type": "object"
+        },
+        "motto": {
+          "properties": {
+            "language": {
+              "type": "string"
+            },
+            "text": {
+              "type": "string"
+            },
+            "translation": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "text"
+          ],
+          "type": "object"
+        },
+        "shield": {
+          "properties": {
+            "charges": {
+              "items": {
+                "$ref": "#/$defs/charge"
+              },
+              "type": "array"
+            },
+            "field": {
+              "properties": {
+                "division": {
+                  "enum": [
+                    "plain",
+                    "per pale",
+                    "per fess",
+                    "per bend",
+                    "per bend sinister",
+                    "per chevron",
+                    "per saltire",
+                    "per cross",
+                    "per pall",
+                    "gyronny"
+                  ]
+                },
+                "tincture": {
+                  "$ref": "#/$defs/tincture"
+                },
+                "tinctures": {
+                  "items": {
+                    "$ref": "#/$defs/tincture"
+                  },
+                  "minItems": 2,
+                  "type": "array"
+                }
+              },
+              "required": [
+                "division"
+              ],
+              "type": "object"
+            }
+          },
+          "required": [
+            "field"
+          ],
+          "type": "object"
+        },
+        "supporters": {
+          "items": {
+            "$ref": "#/$defs/charge"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "shield"
+      ],
+      "type": "object"
+    },
+    "charge": {
+      "anyOf": [
+        {
+          "required": [
+            "name"
+          ]
+        },
+        {
+          "required": [
+            "charge"
+          ]
+        }
+      ],
+      "properties": {
+        "arrangement": {
+          "type": "string"
+        },
+        "attitude": {
+          "type": "string"
+        },
+        "charge": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "charges": {
+          "items": {
+            "$ref": "#/$defs/charge"
+          },
+          "type": "array"
+        },
+        "detail": {
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "ordinary",
+            "charge"
+          ]
+        },
+        "name": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "number": {
+          "minimum": 1,
+          "type": "integer"
+        },
+        "pattern": {
+          "type": "string"
+        },
+        "position": {
+          "type": "string"
+        },
+        "relation": {
+          "type": "string"
+        },
+        "side": {
+          "enum": [
+            "dexter",
+            "sinister"
+          ]
+        },
+        "tincture": {
+          "$ref": "#/$defs/tincture"
+        },
+        "tinctures": {
+          "items": {
+            "$ref": "#/$defs/tincture"
+          },
+          "maxItems": 2,
+          "minItems": 2,
+          "type": "array"
+        }
+      },
+      "type": "object"
+    },
+    "tincture": {
+      "enum": [
+        "argent",
+        "or",
+        "gules",
+        "azure",
+        "sable",
+        "vert",
+        "purpure",
+        "sanguine",
+        "murrey",
+        "tenne",
+        "ermine",
+        "ermines",
+        "vair",
+        "proper"
+      ]
+    }
+  },
+  "$id": "https://example.invalid/armorial-record-0.1.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "achievement": {
+      "$ref": "#/$defs/achievement"
+    },
+    "armiger": {
+      "properties": {
+        "location": {
+          "type": "string"
+        },
+        "name": {
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "type": "object"
+    },
+    "blazon": {
+      "type": "string"
+    },
+    "dates": {
+      "properties": {
+        "assumed": {
+          "format": "date",
+          "type": "string"
+        },
+        "granted": {
+          "format": "date",
+          "type": "string"
+        },
+        "recorded": {
+          "format": "date",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "provenance": {
+      "type": "object"
+    },
+    "registrations": {
+      "items": {
+        "properties": {
+          "body": {
+            "type": "string"
+          },
+          "date": {
+            "format": "date",
+            "type": "string"
+          },
+          "kind": {
+            "type": "string"
+          },
+          "number": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "body"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "spec": {
+      "const": "0.1"
+    },
+    "status": {
+      "enum": [
+        "assumed",
+        "granted",
+        "matriculated",
+        "registered",
+        "borne by prescription"
+      ]
+    },
+    "supersedes": {
+      "properties": {
+        "change": {
+          "type": "string"
+        },
+        "hash": {
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "hash",
+        "change"
+      ],
+      "type": "object"
+    },
+    "type": {
+      "const": "armorial-record"
+    }
+  },
+  "required": [
+    "spec",
+    "id",
+    "type",
+    "armiger",
+    "status",
+    "achievement"
+  ],
+  "title": "Armorial Record, spec 0.1",
+  "type": "object"
+}
