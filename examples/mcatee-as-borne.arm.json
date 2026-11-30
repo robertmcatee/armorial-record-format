@@ -1,0 +1,98 @@
+{
+  "spec": "0.1",
+  "id": "urn:armorial:mcatee-robert-timothy:2",
+  "type": "armorial-record",
+  "armiger": {
+    "name": "Robert Timothy McAtee",
+    "location": "San Antonio, Texas, USA"
+  },
+  "status": "assumed",
+  "dates": {
+    "assumed": "2017-08-07"
+  },
+  "achievement": {
+    "shield": {
+      "field": {
+        "division": "plain",
+        "tincture": "gules"
+      },
+      "charges": [
+        {
+          "kind": "ordinary",
+          "name": "fess",
+          "tincture": "or",
+          "charges": [
+            {
+              "kind": "ordinary",
+              "name": "closet",
+              "pattern": "compony",
+              "tinctures": [
+                "argent",
+                "sable"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "charge",
+          "name": "fusil",
+          "number": 4,
+          "tincture": "or",
+          "position": "in chief",
+          "arrangement": "in fess"
+        }
+      ]
+    },
+    "crest": {
+      "torse": [
+        "or",
+        "gules"
+      ],
+      "elements": [
+        {
+          "charge": "arrow",
+          "number": 6,
+          "tincture": "or",
+          "arrangement": "fretted"
+        },
+        {
+          "charge": "serpent",
+          "tincture": "gules",
+          "relation": "entwined with the arrows"
+        }
+      ]
+    },
+    "helm": {
+      "form": "armet",
+      "material": "steel",
+      "orientation": "in profile facing dexter",
+      "basis": "borne"
+    },
+    "mantling": {
+      "outside": "gules",
+      "lining": "or"
+    },
+    "motto": {
+      "text": "Incepto Ne Desistam",
+      "language": "la"
+    }
+  },
+  "blazon": "Gules, on a fess Or a closet compony Argent and Sable, in chief four fusils Or. Crest: six arrows Or fretted, entwined by a serpent Gules.",
+  "registrations": [
+    {
+      "body": "International Association of Amateur Heralds",
+      "kind": "design certificate",
+      "date": "2017-10-01"
+    },
+    {
+      "body": "Society of American Armigers",
+      "number": "AA0033",
+      "date": "2018-02-25"
+    }
+  ],
+  "supersedes": {
+    "id": "urn:armorial:mcatee-robert-timothy:1",
+    "hash": "sha256:bcb4bd541bd9d6d148254c753e52cdbf54001688dfe7ce6059cb24cc1b3183b3",
+    "change": "Field corrected from Sanguine, a stain, to Gules, a colour. Crest simplified by the armiger from the original rattlesnake design to six arrows fretted, entwined by a serpent."
+  }
+}

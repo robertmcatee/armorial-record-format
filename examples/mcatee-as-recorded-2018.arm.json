@@ -1,0 +1,82 @@
+{
+  "spec": "0.1",
+  "id": "urn:armorial:mcatee-robert-timothy:1",
+  "type": "armorial-record",
+  "armiger": {
+    "name": "Robert Timothy McAtee"
+  },
+  "status": "registered",
+  "provenance": {
+    "recorded_by": "Society of American Armigers",
+    "date": "2018-02-25"
+  },
+  "registrations": [
+    {
+      "body": "Society of American Armigers",
+      "number": "AA0033",
+      "date": "2018-02-25"
+    }
+  ],
+  "achievement": {
+    "shield": {
+      "field": {
+        "division": "plain",
+        "tincture": "sanguine"
+      },
+      "charges": [
+        {
+          "kind": "ordinary",
+          "name": "fess",
+          "tincture": "or",
+          "charges": [
+            {
+              "kind": "ordinary",
+              "name": "closet",
+              "pattern": "compony",
+              "tinctures": [
+                "argent",
+                "sable"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "charge",
+          "name": "fusil",
+          "number": 4,
+          "tincture": "or",
+          "position": "in chief",
+          "arrangement": "in fess"
+        }
+      ]
+    },
+    "crest": {
+      "torse": [
+        "or",
+        "sanguine"
+      ],
+      "elements": [
+        {
+          "charge": "mound",
+          "tincture": "vert",
+          "detail": "grassy"
+        },
+        {
+          "charge": "arrow",
+          "number": 6,
+          "arrangement": "interlaced in saltire, points upwards"
+        },
+        {
+          "charge": "rattlesnake",
+          "tincture": "proper",
+          "attitude": "coiled, about to strike",
+          "relation": "in front of the arrows"
+        }
+      ]
+    },
+    "motto": {
+      "text": "Incepto Ne Desistam",
+      "language": "la"
+    }
+  }
+}
