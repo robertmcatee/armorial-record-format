@@ -91,7 +91,7 @@
                     "per bend sinister",
                     "per chevron",
                     "per saltire",
-                    "per cross",
+                    "quarterly",
                     "per pall",
                     "gyronny"
                   ]
@@ -311,7 +311,8 @@
         "registered",
         "borne by prescription",
         "attributed",
-        "by statute"
+        "by statute",
+        "inherited"
       ]
     },
     "supersedes": {
