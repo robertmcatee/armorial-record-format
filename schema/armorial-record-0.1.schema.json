@@ -309,7 +309,9 @@
         "granted",
         "matriculated",
         "registered",
-        "borne by prescription"
+        "borne by prescription",
+        "attributed",
+        "by statute"
       ]
     },
     "supersedes": {
