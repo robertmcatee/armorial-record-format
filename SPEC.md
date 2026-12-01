@@ -48,7 +48,7 @@ Design rules:
 | `id` | yes | Globally unique record identifier (URI or URN). |
 | `type` | yes | `"armorial-record"`. |
 | `armiger` | yes | Object: `name`, optional `location`, optional external identifiers. |
-| `status` | yes | `assumed`, `granted`, `matriculated`, `registered`, `attributed`, `by statute`, or `borne by prescription`. |
+| `status` | yes | `assumed`, `granted`, `matriculated`, `registered`, `attributed`, `inherited`, `by statute`, or `borne by prescription`. |
 | `dates` | no | `assumed`, `granted`, `recorded`, as ISO 8601 dates. |
 | `achievement` | yes | The arms themselves; see section 3. |
 | `blazon` | no | The conventional blazon text, as a rendered view of the achievement. Informative only. |
@@ -82,8 +82,8 @@ A two-tincture pattern (e.g. compony, chequy, barry) is expressed as
 `shield.field` is `{ division, tincture }` or, for divided fields,
 `{ division, tinctures }` with one tincture per part, in blazon order.
 Divisions in v0.1: `plain`, `per pale`, `per fess`, `per bend`,
-`per bend sinister`, `per chevron`, `per saltire`, `per cross`
-(quarterly), `per pall`, `gyronny`, `tierced` forms by extension.
+`per bend sinister`, `per chevron`, `per saltire`, `quarterly`,
+`per pall`, `gyronny`, `tierced` forms by extension.
 
 `shield.charges` is an ordered array of charge objects. Ordinaries are
 charges with `kind: "ordinary"`. A charge object:
